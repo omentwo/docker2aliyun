@@ -1,0 +1,72 @@
+{
+  "status": "1",
+  "count": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "forecasts": [
+    {
+      "city": "龙华区",
+      "adcode": "460106",
+      "province": "海南",
+      "reporttime": "2026-12-25 12:03:38",
+      "casts": [
+        {
+          "date": "2026-12-25",
+          "week": "5",
+          "dayweather": "小雨",
+          "nightweather": "多云",
+          "daytemp": "16",
+          "nighttemp": "13",
+          "daywind": "北",
+          "nightwind": "北",
+          "daypower": "1-3",
+          "nightpower": "1-3",
+          "daytemp_float": "16.0",
+          "nighttemp_float": "13.0"
+        },
+        {
+          "date": "2026-12-26",
+          "week": "6",
+          "dayweather": "多云",
+          "nightweather": "多云",
+          "daytemp": "15",
+          "nighttemp": "11",
+          "daywind": "东北",
+          "nightwind": "东北",
+          "daypower": "1-3",
+          "nightpower": "1-3",
+          "daytemp_float": "15.0",
+          "nighttemp_float": "11.0"
+        },
+        {
+          "date": "2026-12-27",
+          "week": "7",
+          "dayweather": "多云",
+          "nightweather": "多云",
+          "daytemp": "14",
+          "nighttemp": "10",
+          "daywind": "东北",
+          "nightwind": "东北",
+          "daypower": "1-3",
+          "nightpower": "1-3",
+          "daytemp_float": "14.0",
+          "nighttemp_float": "10.0"
+        },
+        {
+          "date": "2026-12-28",
+          "week": "1",
+          "dayweather": "阴",
+          "nightweather": "阴",
+          "daytemp": "22",
+          "nighttemp": "14",
+          "daywind": "北",
+          "nightwind": "北",
+          "daypower": "1-3",
+          "nightpower": "1-3",
+          "daytemp_float": "22.0",
+          "nighttemp_float": "14.0"
+        }
+      ]
+    }
+  ]
+}
